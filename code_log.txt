@@ -1,0 +1,70 @@
+2026-Jul-26-10:55:04 : Preliminaries complete. Initiating ETL process
+2026-Jul-26-10:55:04 : Data extraction started
+2026-Jul-26-10:55:09 : Data extraction complete. Inspecting DataFrame:
+2026-Jul-26-12:58:43 : Preliminaries complete. Initiating ETL process
+2026-Jul-26-12:58:43 : Data extraction started
+2026-Jul-26-12:58:46 : Data extraction complete
+2026-Jul-26-12:58:46 : Data transformation started
+2026-Jul-26-12:58:46 : Data transformation complete
+2026-Jul-26-13:15:08 : Preliminaries complete. Initiating ETL process
+2026-Jul-26-13:15:08 : Data extraction started
+2026-Jul-26-13:15:11 : Data extraction complete
+2026-Jul-26-13:15:11 : Data transformation started
+2026-Jul-26-13:15:11 : Data transformation complete
+2026-Jul-26-13:19:44 : Preliminaries complete. Initiating ETL process
+2026-Jul-26-13:19:44 : Data extraction started
+2026-Jul-26-13:19:46 : Data extraction complete
+2026-Jul-26-13:19:46 : Data transformation started
+2026-Jul-26-13:19:46 : Data transformation complete
+2026-Jul-26-13:56:49 : Preliminaries complete. Initiating ETL process
+2026-Jul-26-13:56:49 : Data extraction started
+2026-Jul-26-13:56:53 : Data extraction complete
+2026-Jul-26-13:56:53 : Data transformation started
+2026-Jul-26-13:56:53 : Data transformation complete
+2026-Jul-26-13:56:53 : Data saving to CSV started
+2026-Jul-26-13:56:53 : Data saved to CSV file
+2026-Jul-26-13:56:53 : SQL Database connection initiated
+2026-Jul-26-13:56:53 : Data loading to DB started
+2026-Jul-26-13:56:53 : Data loaded to Database as table
+2026-Jul-26-13:56:53 : Running queries
+2026-Jul-26-13:56:53 : Server connection closed
+2026-Jul-26-13:56:53 : Process Finished
+2026-Jul-26-13:58:25 : Preliminaries complete. Initiating ETL process
+2026-Jul-26-13:58:25 : Data extraction started
+2026-Jul-26-13:58:27 : Data extraction complete
+2026-Jul-26-13:58:27 : Data transformation started
+2026-Jul-26-13:58:27 : Data transformation complete
+2026-Jul-26-13:58:27 : Data saving to CSV started
+2026-Jul-26-13:58:27 : Data saved to CSV file
+2026-Jul-26-13:58:27 : SQL Database connection initiated
+2026-Jul-26-13:58:27 : Data loading to DB started
+2026-Jul-26-13:58:27 : Data loaded to Database as table
+2026-Jul-26-13:58:27 : Running queries
+2026-Jul-26-13:58:27 : Server connection closed
+2026-Jul-26-13:58:27 : Process Finished
+2026-Jul-26-14:01:03 : Preliminaries complete. Initiating ETL process
+2026-Jul-26-14:01:03 : Data extraction started
+2026-Jul-26-14:01:05 : Data extraction complete
+2026-Jul-26-14:01:05 : Data transformation started
+2026-Jul-26-14:01:05 : Data transformation complete
+2026-Jul-26-14:01:05 : Data saving to CSV started
+2026-Jul-26-14:01:05 : Data saved to CSV file
+2026-Jul-26-14:01:05 : SQL Database connection initiated
+2026-Jul-26-14:01:05 : Data loading to DB started
+2026-Jul-26-14:01:05 : Data loaded to Database as table
+2026-Jul-26-14:01:05 : Running queries
+2026-Jul-26-14:01:05 : Server connection closed
+2026-Jul-26-14:01:05 : Process Finished
+2026-Jul-27-09:47:12 : Preliminaries complete. Initiating ETL process
+2026-Jul-27-09:47:12 : Data extraction started
+2026-Jul-27-09:47:15 : Data extraction complete
+2026-Jul-27-09:47:15 : Data transformation started
+2026-Jul-27-09:47:15 : Data transformation complete
+2026-Jul-27-09:47:15 : Data saving to CSV started
+2026-Jul-27-09:47:15 : Data saved to CSV file
+2026-Jul-27-09:47:15 : SQL Database connection initiated
+2026-Jul-27-09:47:15 : Data loading to DB started
+2026-Jul-27-09:47:15 : Data loaded to Database as table
+2026-Jul-27-09:47:15 : Running queries
+2026-Jul-27-09:47:15 : Server connection closed
+2026-Jul-27-09:47:15 : Process Finished
